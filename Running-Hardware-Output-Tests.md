@@ -10,4 +10,6 @@ cd src
 
 3. In this folder you will find test programs for each piece of hardware, they are named descriptively - the commented code at the top includes compilation instructions.
 
+Links below show output tests being run.
+
 * [Video of Joystick being tested](https://www.youtube.com/watch?v=WBe9zrdBjzM)
