@@ -8,4 +8,6 @@ cd Main
 cd src
 ```
 
-3. In this folder you will find test programs for each piece of hardware, they are named descriptively - the commented code at the top includes installation instructions.
+3. In this folder you will find test programs for each piece of hardware, they are named descriptively - the commented code at the top includes compilation instructions.
+
+* [Video of Joystick being tested](https://www.youtube.com/watch?v=WBe9zrdBjzM)
