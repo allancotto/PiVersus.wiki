@@ -1,6 +1,6 @@
-# Frameworks
+# Packages / Libraries
 
-The following frameworks were used during the development of PiVersus:
+The following packages / libraries were used during the development of PiVersus:
 * SFML
 * wiringPi
 * catch2
