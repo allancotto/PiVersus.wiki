@@ -8,7 +8,7 @@ Welcome to the PiVersus wiki!
 
 ## Software
 
-* [[Packages and Libraries]]
+* [[Packages  and  Libraries]]
 * [[RealTime Responsiveness]]
 * [[UML Class Diagram]]
 
