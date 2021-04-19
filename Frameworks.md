@@ -1,15 +1,17 @@
-## Framework
+# Frameworks
 
-A series of frameworks were used during the development of PiVersus, including:
+The following frameworks were used during the development of PiVersus:
 * SFML
 * wiringPi
 * catch2
 
-These provide functionality for the project in several areas such as media processing, interfacing software and hardware components, and unit testing. A more detailed look is shown below:
+These provide functionality for the project in several areas such as media solutions, interfacing software and hardware components, and unit testing. A more detailed look is shown below:
+
+---
 
 ![SFML_Logo svg](https://user-images.githubusercontent.com/68835732/115280502-e9a75000-a13f-11eb-809a-8047de6754ef.png)
 
-* ## SFML
+## SFML
 The Simple and Fast Media Library (SFML) is a portable API written in C++ that was used as a tool for game development. 
 
 SFML is divided into five modules, of which three of them were used in PiVersus:
@@ -17,11 +19,15 @@ SFML is divided into five modules, of which three of them were used in PiVersus:
 * Graphics Module
 * Window Module (required as a dependency for the Graphics Module)
 
+SFML enabled the design and implementation of graphics for PiVersus' games.
+
 [SFML Website](https://www.sfml-dev.org/ "Simple and Fast Media Library")
+
+---
 
 ![wiringPi-logo](https://user-images.githubusercontent.com/68835732/115283457-4821fd80-a143-11eb-8892-e5decd9585ff.png)
 
-* ## WiringPi
+## WiringPi
 
 WiringPi is a PIN-based GPIO access library for the Raspberry Pi.
 
@@ -50,8 +56,13 @@ Driver::Driver(){
 
 }
 ```
+[Wiring Pi Website](http://wiringpi.com/ "Wiring Pi")
+
+---
+
 ![catch2-logo-white-bg](https://user-images.githubusercontent.com/68835732/115283194-f5484600-a142-11eb-9867-2642ebf989cc.png)
 
 ## Catch2
 
-Catch2 is a unit testing framework for C++.
+Catch2 is a unit testing framework for C++. It was used to perform several tests on the drivers for the push button and joystick outputs.
+Unit tests were also performed to review the states of the Thread Manager and the instruction state selection.
