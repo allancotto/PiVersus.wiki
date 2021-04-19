@@ -13,4 +13,5 @@ Welcome to the PiVersus wiki!
 
 * [[Game Descriptions]]
 * [[Game Layout Designs]]
+* [[Game Logos]]
 
