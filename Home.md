@@ -1,10 +1,20 @@
 Welcome to the PiVersus wiki!
 
-## Main categories
+## Hardware
 
 * [[Wiring Diagrams]]
 * [[Running Hardware Output Tests]]
+
+# Software
+
+* [[UML Diagram]]
+
+
+
+
+
+## Game Related
+
 * [[Game Descriptions]]
 * [[Game Layout Designs]]
-
 
