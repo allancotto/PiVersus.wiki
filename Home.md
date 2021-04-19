@@ -7,7 +7,7 @@ Welcome to the PiVersus wiki!
 
 ## Software
 
-* [[UML Diagram]]
+* [[UML Class Diagram]]
 
 ## Game Related
 
