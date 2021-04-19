@@ -64,5 +64,15 @@ Driver::Driver(){
 
 ## Catch2
 
-Catch2 is a unit testing framework for C++. It was used to perform several tests on the drivers for the push button and joystick outputs.
-Unit tests were also performed to review the states of the Thread Manager and the instruction state selection.
+Catch2 is a unit testing framework for C++. Units test were performed on tests.cpp for reviewing:
+
+* Driver for the push button and joystick outputs
+* States of the Thread Manager
+* States for instruction selection
+* Game screen acceleration values
+* Countdown function used in the game
+
+[Catch2 Website](https://github.com/catchorg/Catch2 "Catch2")
+
+---
+
