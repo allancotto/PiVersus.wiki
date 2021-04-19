@@ -5,6 +5,6 @@ Welcome to the PiVersus wiki!
 * [[Wiring Diagrams]]
 * [[Running Hardware Output Tests]]
 * [[Game Descriptions]]
-
+* [[Game Layout Designs]]
 
 
