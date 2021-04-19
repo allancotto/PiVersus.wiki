@@ -9,10 +9,6 @@ Welcome to the PiVersus wiki!
 
 * [[UML Diagram]]
 
-
-
-
-
 ## Game Related
 
 * [[Game Descriptions]]
