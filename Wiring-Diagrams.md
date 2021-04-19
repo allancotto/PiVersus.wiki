@@ -1,3 +1,6 @@
+Below are all the wiring diagrams for the hardware, links to the hardware used can be found in the ReadMe.
+
+
 ![Schematic 1](https://user-images.githubusercontent.com/68835732/113633467-eeaad080-9664-11eb-8d0d-5ba3c6a82a3b.png)
 
 
