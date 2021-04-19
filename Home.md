@@ -8,6 +8,7 @@ Welcome to the PiVersus wiki!
 ## Software
 
 * [[UML Class Diagram]]
+*[[RealTime Responsiveness]]
 
 ## Game Related
 
