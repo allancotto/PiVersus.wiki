@@ -1,4 +1,4 @@
-# Packages / Libraries
+# Packages and Libraries
 
 The following packages / libraries were used during the development of PiVersus:
 * SFML
