@@ -5,7 +5,7 @@ Welcome to the PiVersus wiki!
 * [[Wiring Diagrams]]
 * [[Running Hardware Output Tests]]
 
-# Software
+## Software
 
 * [[UML Diagram]]
 
